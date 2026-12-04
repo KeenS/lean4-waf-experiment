@@ -1,0 +1,13 @@
+name = "web"
+version = "0.1.0"
+defaultTargets = ["web", "Todo"]
+
+[[lean_lib]]
+name = "Web"
+
+[[lean_lib]]
+name = "Todo"
+
+[[lean_exe]]
+name = "web"
+root = "Main"
